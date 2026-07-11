@@ -27,3 +27,10 @@ A medical devices company in Egypt was booking **EGP 13.8M** in orders but only 
 ![Executive Overview](page1.png)
 ![Product & Channel](page2.png)
 ![City & Operations](page3.png)
+
+## 📁 Project Files
+
+| File | Description |
+|---|---|
+| `Medical_Devices_Excel_Analysis.xlsx` | Data cleaning & Pivot Tables |
+| `Medical_Devices_Dashboard.pbix` | Interactive Power BI Dashboard |
