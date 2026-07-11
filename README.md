@@ -23,3 +23,7 @@ A medical devices company in Egypt was booking **EGP 13.8M** in orders but only 
 ---
 
 ## 📊 Dashboard Preview
+
+![Executive Overview](page1.png)
+![Product & Channel](page2.png)
+![City & Operations](page3.png)
